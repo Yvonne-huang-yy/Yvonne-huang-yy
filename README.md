@@ -4,7 +4,18 @@
 
 I'm an Automation undergraduate at Donghua University. My favorite part of a robotics project is the moment the hardware finally does what the code says it should. I work on vision-guided manipulation, embedded prototypes, and motion control.
 
-Off the workbench, I'm the one with a big backpack and a camera. A snowy trail, a ski day, or a pony that lets me say hello will do nicely. 🎒
+<table>
+  <tr>
+    <td valign="middle">
+      Off the workbench, I'm the one with a big backpack and a camera.
+      A snowy trail, a ski day, or a pony that lets me say hello will do nicely. 🎒
+    </td>
+    <td align="right" valign="middle">
+      <img src="assets/motivation.jpg" width="180"
+           alt="A colorful meme reading: I'm going to succeed because I'm crazy.">
+    </td>
+  </tr>
+</table>
 
 ## 📷 A few moments away from the workbench
 
