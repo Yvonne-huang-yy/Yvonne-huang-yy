@@ -1,16 +1,10 @@
-<table>
-  <tr>
-    <td valign="middle">
-      <h1>Hey, I'm Yvonne Huang! 👋</h1>
-      <p><strong>Robotics · Computer Vision · Embedded Systems</strong></p>
-      <p>I'm an Automation undergraduate at Donghua University. My favorite part of a robotics project is the moment the hardware finally does what the code says it should. I work on vision-guided manipulation, embedded prototypes, and motion control.</p>
-      <p>Off the workbench, I'm the one with a big backpack and a camera. A snowy trail, a ski day, or a pony that lets me say hello will do nicely. 🎒</p>
-    </td>
-    <td align="center" valign="middle">
-      <img src="assets/first-backpacking-trip.jpg" width="200" alt="Yvonne with her trekking backpack and chest-mounted camera">
-    </td>
-  </tr>
-</table>
+# Hey, I'm Yvonne Huang! 👋
+
+**Robotics · Computer Vision · Embedded Systems**
+
+I'm an Automation undergraduate at Donghua University. My favorite part of a robotics project is the moment the hardware finally does what the code says it should. I work on vision-guided manipulation, embedded prototypes, and motion control.
+
+Off the workbench, I'm the one with a big backpack and a camera. A snowy trail, a ski day, or a pony that lets me say hello will do nicely. 🎒
 
 ## 📷 A few moments away from the workbench
 
